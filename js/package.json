@@ -1,0 +1,74 @@
+{
+  "name": "@runapi.ai/ltx-video",
+  "runapi": {
+    "slug": "ltx-video"
+  },
+  "version": "0.1.0",
+  "description": "RunAPI LTX Video SDK for text, image, and audio-to-video generation in JavaScript, Python, Ruby, Go, Java, and PHP",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@runapi.ai/core": "^0.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^4.1.11",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.11"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "runapi",
+    "runapi-ai",
+    "ltx-video",
+    "api",
+    "sdk",
+    "typescript",
+    "python",
+    "ruby",
+    "golang",
+    "java",
+    "maven",
+    "gradle",
+    "video-generation",
+    "text-to-video",
+    "video-api",
+    "ltx-video-ai-api"
+  ],
+  "author": "RunAPI",
+  "license": "Apache-2.0",
+  "homepage": "https://runapi.ai/models/ltx-video",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runapi-ai/ltx-video-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/runapi-ai/ltx-video-sdk/issues"
+  }
+}

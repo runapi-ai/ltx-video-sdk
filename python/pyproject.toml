@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "runapi-ltx-video"
+version = "0.1.0"
+description = "RunAPI LTX Video SDK for text, image, and audio-to-video generation in JavaScript, Python, Ruby, Go, Java, and PHP"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+license = "Apache-2.0"
+authors = [{ name = "RunAPI", email = "contact@runapi.ai" }]
+keywords = ["runapi", "runapi-ai", "ltx-video", "api", "sdk", "typescript", "python", "ruby", "golang", "java", "maven", "gradle", "video-generation", "text-to-video", "video-api", "ltx-video-ai-api"]
+dependencies = ["runapi-core~=0.12.0"]
+
+[project.urls]
+Homepage = "https://runapi.ai/models/ltx-video"
+Documentation = "https://runapi.ai/docs/resources/sdks"
+Source = "https://github.com/runapi-ai/ltx-video-sdk"
+Issues = "https://github.com/runapi-ai/ltx-video-sdk/issues"
+Changelog = "https://github.com/runapi-ai/ltx-video-sdk/blob/main/CHANGELOG.md"
+"Release Notes" = "https://github.com/runapi-ai/ltx-video-sdk/releases/tag/python%2Fv0.1.0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/runapi"]
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.runapi]
+slug = "ltx-video"
